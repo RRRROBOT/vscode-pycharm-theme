@@ -1,0 +1,44 @@
+{
+  "name": "vscode-pycharm-theme",
+  "displayName": "Darcula PyCharm Theme (Local)",
+  "description": "Local edition based on garytyler.darcula-pycharm 1.0.0.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RRRROBOT/vscode-pycharm-theme.git"
+  },
+  "publisher": "local",
+  "preview": false,
+  "extensionDependencies": [
+    "magicstack.magicpython"
+  ],
+  "engines": {
+    "vscode": "^1.21.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "darcula",
+    "pycharm",
+    "IntelliJ",
+    "django",
+    "python"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Darcula Pycharm with Dark GUI (Local)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/darcula-pycharm-dark-gui-color-theme.json"
+      },
+      {
+        "label": "Darcula Pycharm with Light GUI (Local)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/darcula-pycharm-light-gui-color-theme.json"
+      }
+    ]
+  },
+  "private": true
+}
