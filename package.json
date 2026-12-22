@@ -10,9 +10,6 @@
   },
   "publisher": "local",
   "preview": false,
-  "extensionDependencies": [
-    "magicstack.magicpython"
-  ],
   "engines": {
     "vscode": "^1.21.0"
   },
